@@ -4,7 +4,7 @@ GRTK is a visualization software based on Python created by The Ding Lab @ UCIrv
 
 Navigate to different pages using the "pages" widgets on the right.
 
-
+![image](https://github.com/UCI-Ding-Lab/grtk/assets/74623731/3ff5f0ee-b076-477a-831d-17136bc1c01e)
 
 #### Table of Content
 
