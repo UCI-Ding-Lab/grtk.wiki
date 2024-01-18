@@ -1,5 +1,3 @@
-GRTK: Data Visualization Software
-
 GRTK as known as .GR File TK GUI, originally designed to open .GR files and perform calculations. The program is entirely written in Python and was proposed and developed by The Ding Lab Tweezer Group at UC Irvine.
 
 Items 1-5 in the directory are the basics of using the software, while the remaining features can assist users in editing, creating, and exporting.
